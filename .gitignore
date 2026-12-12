@@ -29,3 +29,5 @@ videos/*.mkv
 .DS_Store
 Thumbs.db
 "@ | Set-Content -Encoding ASCII .gitignore
+# Local camera calibration
+config/calibration.json
