@@ -1,0 +1,31 @@
+@"
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated results
+outputs/
+*.log
+
+# Local video recordings
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+videos/*.mkv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Encoding ASCII .gitignore
